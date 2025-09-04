@@ -1,0 +1,14 @@
+{
+    "vvc.out": {
+        "energy": 2093.54508,
+        "charges": [
+            {
+                "atom": 1,
+                "symbol": "C",
+                "charge": -0.479686
+            }
+        ],
+        "dipole": null,
+        "formula": "C31 H64  =    95 atoms"
+    }
+}
